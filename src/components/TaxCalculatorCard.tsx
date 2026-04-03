@@ -64,7 +64,7 @@ export function TaxCalculatorCard() {
         </p>
       </header>
 
-      <form className="space-y-4" onSubmit={handleCalculate}>
+      <form className="space-y-4" noValidate onSubmit={handleCalculate}>
         <label htmlFor="salary" className="block text-sm font-semibold text-slate-800">
           Salario mensual (RD$)
         </label>
